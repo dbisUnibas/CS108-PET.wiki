@@ -123,7 +123,8 @@ not the **template**)
 
 The **entity** `requirement` has the following fields:
 
- - `name` (Type: Simple) 
+ - `name` (Type: Simple)
+ - `excerpt` (Type: Simple) 
  - `description` (Type: Simple) 
  - `maxPoints` (Type: Simple)
  - `minMS` (Type: Subentity: `milestone`)
@@ -132,6 +133,8 @@ The **entity** `requirement` has the following fields:
  - `mandatory` (Type: Conditional)
  - `malus` (Type: Conditional)
  - `meta` (Type: Parametrized) Parameter: key of meta data property.
+ - `type` (Type: Simple)
+ - `category` (type: Simple)
  
 ### Milestone
 

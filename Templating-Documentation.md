@@ -2,7 +2,7 @@
 
 ## Terminology
 
-`ReqMan`'s core are the six **entities**:
+`CS108-PET`'s core are the six **entities**:
  
  - `requirement`
  - `milestone`
@@ -25,7 +25,7 @@ types of **field**s:
   when the field's value is true, the second one if the field's value is false
  - List fields render the complete list of what they stand for.
 
-`ReqMan`'s templating language (RMTL) is built upon **expression*s, which address
+`CS108-PET`'s templating language (PMTL) is built upon **expression*s, which address
 a certain **field** of an **entity**.
 
 ## Syntax
@@ -46,19 +46,19 @@ rendered if the conditional field meets its condition, while
 field does ont meet its condition.
 
 > ### WARNING
-> As of version 0.4 RMTL does not
+> As of version 0.4 PMTL does not
 > support expressions as parameter (parametrized field parameter 
 > **as well as** conditional field parameters).
 > Thus `${<entity>.<field>[${<entity>.<field>]}` is not allowed.
 >
-> As of version 0.4 RMTL does not support expressions
+> As of version 0.4 PMTL does not support expressions
 > with parametrized or conditional sub entity fields.
 > Thus `${<entity>.<subentity-field>.<parametrized-field>[<param>]}`
 > is not allowed.
 
 ## Templating
 
-Templates for `reqman` are written in any language or format desired. The only
+Templates for `cs108pet` are written in any language or format desired. The only
 requirement for templating files is the one, that they must be plain text.
 Probably the most common use case would be to either have a `html` or `tex`
 export.

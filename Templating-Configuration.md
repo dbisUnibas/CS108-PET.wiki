@@ -2,7 +2,7 @@
 
 ## Lookup ordering
 
-1. Is in the directory of the executing jar a `reqman.config` file with a respective `templating` property?
+1. Is in the directory of the executing jar a `cs108pet.config` file with a respective `templating` property?
 2. Is in the directory of the executing jar a folder `templating`?
  1. Is there a `templating.config` file?
  2. Are there any `.template` files:
@@ -45,9 +45,9 @@ configuration the rendering of `milestone` would be omitted:
 		}
 	}
 	
-## Configuration within `reqman.config`
+## Configuration within `cs108pet.config`
 
-Within the `reqman.config` file use the same JSON-object as mentioned above.
+Within the `cs108pet.config` file use the same JSON-object as mentioned above.
 The object is named `templating`:
 
 	{
